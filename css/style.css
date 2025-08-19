@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.manrope-font{
+  font-family: "Manrope";
+  font-optical-sizing: auto;
+}
+.container{
+  max-width: 1080px;
+}
+.color{
+  color: #777777;
+}
+.h-color{
+  color: #1C1C1C;
+}
